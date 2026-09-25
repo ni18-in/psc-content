@@ -1,11 +1,17 @@
 {
   "exam_id": "tnpsc",
-  "content_version": "1.0.0",
-  "last_updated": "2026-09-05T12:00:00Z",
+  "content_version": "2.0.0",
+  "last_updated": "2026-09-26T02:00:00Z",
   "chunks": [
     "questions_general_tamil.json",
+    "questions_tamil_scholars.json",
     "questions_tamil_nadu_history.json",
-    "questions_general_studies.json",
-    "questions_aptitude.json"
+    "questions_tamil_nadu_administration.json",
+    "questions_indian_polity.json",
+    "questions_general_science.json",
+    "questions_economy_geography.json",
+    "questions_aptitude.json",
+    "questions_pyq_group4_2024.json",
+    "questions_pyq_group4_2022.json"
   ]
 }

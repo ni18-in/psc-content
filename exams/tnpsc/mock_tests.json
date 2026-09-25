@@ -1,20 +1,38 @@
 {
   "tests": [
     {
-      "id": "tnpsc_group4_mock_01",
-      "title": "TNPSC Group 4 & VAO Full Mock Test 01",
-      "description": "200 வினாக்கள், 180 நிமிடங்கள் - பொதுத்தமிழ் (100) + பொது அறிவு (75) + கணிதம் (25). எதிர்மறை மதிப்பெண் இல்லை.",
+      "id": "tnpsc_full_mock_01",
+      "title": "TNPSC குரூப் 4 & VAO முழு மாதிரித் தேர்வு - 01",
+      "description": "அசல் தேர்வு முறை: பொதுத்தமிழ், பொது அறிவு, தமிழ்நாடு வரலாறு மற்றும் திறனறிவு வினாக்கள். எதிர்மறை மதிப்பெண் இல்லை.",
       "duration_minutes": 180,
       "total_questions": 200,
       "negative_marking": 0.0,
       "question_ids": []
     },
     {
-      "id": "tnpsc_tamil_sectional_02",
-      "title": "பொதுத் தமிழ் மாதிரித் தேர்வு (100 வினாக்கள்)",
-      "description": "இலக்கணம், இலக்கியம், திருக்குறள் மற்றும் தமிழ் அறிஞர்கள் சிறப்பு மாதிரித் தேர்வு",
-      "duration_minutes": 90,
-      "total_questions": 100,
+      "id": "tnpsc_general_tamil_sectional",
+      "title": "பொதுத்தமிழ் சிறப்பு மாதிரித் தேர்வு (பகுதி அ, ஆ, இ)",
+      "description": "இலக்கணம், திருக்குறள், சங்க இலக்கியம் மற்றும் தமிழ் அறிஞர்கள் சிறப்புத் தேர்வு.",
+      "duration_minutes": 60,
+      "total_questions": 60,
+      "negative_marking": 0.0,
+      "question_ids": []
+    },
+    {
+      "id": "tnpsc_unit8_9_special",
+      "title": "அலகு 8 & அலகு 9 சிறப்பு மாதிரித் தேர்வு",
+      "description": "கீழடி, சங்க காலம், சமூக நீதி, தந்தை பெரியார் மற்றும் தமிழ்நாடு அரசு நலத்திட்டங்கள்.",
+      "duration_minutes": 60,
+      "total_questions": 60,
+      "negative_marking": 0.0,
+      "question_ids": []
+    },
+    {
+      "id": "tnpsc_pyq_test_speed",
+      "title": "முந்தைய ஆண்டு வினாக்கள் அதிவேகத் தேர்வு (PYQ Challenge)",
+      "description": "2022 & 2024 குரூப் 4 அதிகாரப்பூர்வ வினாத்தாள் தேர்வு பயிற்சி.",
+      "duration_minutes": 50,
+      "total_questions": 50,
       "negative_marking": 0.0,
       "question_ids": []
     }

@@ -2,35 +2,83 @@
   "subjects": [
     {
       "id": "general_tamil",
-      "name_ta": "பொதுத் தமிழ் (General Tamil)",
+      "name_ta": "பொதுத்தமிழ் (இலக்கணம் & இலக்கியம்)",
       "name_en": "General Tamil (Grammar & Literature)",
       "icon": "auto_stories",
-      "question_count": 25,
+      "question_count": 30,
       "chunk_file": "questions_general_tamil.json"
     },
     {
+      "id": "tamil_scholars",
+      "name_ta": "தமிழ் அறிஞர்களும் தமிழ்த் தொண்டும்",
+      "name_en": "Tamil Scholars & Literary Heritage",
+      "icon": "menu_book",
+      "question_count": 30,
+      "chunk_file": "questions_tamil_scholars.json"
+    },
+    {
       "id": "tamil_nadu_history",
-      "name_ta": "அலகு 8: தமிழ்நாட்டின் வரலாறு & பண்பாடு",
+      "name_ta": "அலகு 8: தமிழ்நாட்டின் வரலாறு, மரபு & பண்பாடு",
       "name_en": "Unit 8: TN History & Culture",
       "icon": "account_balance",
-      "question_count": 25,
+      "question_count": 30,
       "chunk_file": "questions_tamil_nadu_history.json"
     },
     {
-      "id": "general_studies",
-      "name_ta": "பொது அறிவியல் & இந்திய அரசியலமைப்பு",
-      "name_en": "General Studies & Indian Polity",
+      "id": "tamil_nadu_administration",
+      "name_ta": "அலகு 9: தமிழகத்தில் வளர்ச்சி நிர்வாகம்",
+      "name_en": "Unit 9: Development Administration in TN",
+      "icon": "corporate_fare",
+      "question_count": 30,
+      "chunk_file": "questions_tamil_nadu_administration.json"
+    },
+    {
+      "id": "indian_polity",
+      "name_ta": "இந்திய அரசியலமைப்பு & சட்டம்",
+      "name_en": "Indian Polity & Constitution",
       "icon": "gavel",
-      "question_count": 25,
-      "chunk_file": "questions_general_studies.json"
+      "question_count": 30,
+      "chunk_file": "questions_indian_polity.json"
+    },
+    {
+      "id": "general_science",
+      "name_ta": "பொது அறிவியல் (General Science)",
+      "name_en": "General Science",
+      "icon": "science",
+      "question_count": 30,
+      "chunk_file": "questions_general_science.json"
+    },
+    {
+      "id": "economy_geography",
+      "name_ta": "பொருளாதாரம் & புவியியல்",
+      "name_en": "Economy & Geography",
+      "icon": "trending_up",
+      "question_count": 30,
+      "chunk_file": "questions_economy_geography.json"
     },
     {
       "id": "aptitude",
       "name_ta": "திறனறிவும் மனக்கணக்கு நுண்ணறிவும்",
       "name_en": "Aptitude & Mental Ability",
       "icon": "calculate",
-      "question_count": 25,
+      "question_count": 30,
       "chunk_file": "questions_aptitude.json"
+    },
+    {
+      "id": "tnpsc_pyq_group4_2024",
+      "name_ta": "TNPSC குரூப் 4 முந்தைய ஆண்டு வினாக்கள் (2024)",
+      "name_en": "TNPSC Group 4 Official PYQ (2024)",
+      "icon": "verified",
+      "question_count": 25,
+      "chunk_file": "questions_pyq_group4_2024.json"
+    },
+    {
+      "id": "tnpsc_pyq_group4_2022",
+      "name_ta": "TNPSC குரூப் 4 முந்தைய ஆண்டு வினாக்கள் (2022)",
+      "name_en": "TNPSC Group 4 Official PYQ (2022)",
+      "icon": "verified",
+      "question_count": 25,
+      "chunk_file": "questions_pyq_group4_2022.json"
     }
   ]
 }
