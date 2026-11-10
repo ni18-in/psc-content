@@ -1,0 +1,135 @@
+{
+  "subject_id": "symbols_holidays",
+  "questions": [
+    {
+      "id": "uscivics_q119",
+      "question": "What is the capital of the United States?",
+      "options": [
+        "New York City",
+        "Philadelphia",
+        "Boston",
+        "Washington, D.C."
+      ],
+      "correct_answer": 3,
+      "explanation": "Official USCIS answer: Washington, D.C. (USCIS 2025 civics test, question 119 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q120",
+      "question": "Where is the Statue of Liberty?",
+      "options": [
+        "Philadelphia",
+        "Boston Harbor",
+        "Washington, D.C.",
+        "New York Harbor"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: New York (Harbor); Liberty Island [Also acceptable are New Jersey, near New York City, and on the Hudson (River).]. (USCIS 2025 civics test, question 120 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q121",
+      "question": "Why does the flag have 13 stripes?",
+      "options": [
+        "Because the Bill of Rights has 13 amendments",
+        "Because there were 13 original colonies",
+        "Because the Revolutionary War lasted 13 years",
+        "Because there were 13 Founding Fathers"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: (Because there were) 13 original colonies; (Because the stripes) represent the original colonies. (USCIS 2025 civics test, question 121 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q122",
+      "question": "Why does the flag have 50 stars?",
+      "options": [
+        "Because 50 people signed the Declaration of Independence",
+        "Because there are 50 states",
+        "Because there were 50 original colonies",
+        "Because the Constitution has 50 amendments"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: (Because there is) one star for each state; (Because) each star represents a state; (Because there are) 50 states. (USCIS 2025 civics test, question 122 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q123",
+      "question": "What is the name of the national anthem?",
+      "options": [
+        "The Star-Spangled Banner",
+        "America the Beautiful",
+        "My Country, 'Tis of Thee",
+        "God Bless America"
+      ],
+      "correct_answer": 0,
+      "explanation": "Official USCIS answer: The Star-Spangled Banner. (USCIS 2025 civics test, question 123 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q124",
+      "question": "The Nation’s first motto was “E Pluribus Unum.” What does that mean?",
+      "options": [
+        "Out of many, one",
+        "Liberty and justice for all",
+        "We the People",
+        "In God we trust"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: Out of many, one; We all become one. (USCIS 2025 civics test, question 124 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q125",
+      "question": "What is Independence Day?",
+      "options": [
+        "A holiday to celebrate U.S. independence (from Britain)",
+        "A holiday to honor past presidents",
+        "A holiday to honor soldiers who died in military service",
+        "A holiday to honor American workers"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: A holiday to celebrate U.S. independence (from Britain); The country’s birthday. (USCIS 2025 civics test, question 125 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q126",
+      "question": "Name three national U.S. holidays.",
+      "options": [
+        "Valentine's Day, St. Patrick's Day, and New Year's Day",
+        "Halloween, Valentine's Day, and Labor Day",
+        "Memorial Day, Independence Day, and Thanksgiving Day",
+        "Flag Day, Election Day, and Christmas Day"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: New Year’s Day; Martin Luther King, Jr. Day; Presidents Day (Washington’s Birthday); Memorial Day; Juneteenth; Independence Day; Labor Day; Columbus Day; and others listed by USCIS. (USCIS 2025 civics test, question 126 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q127",
+      "question": "What is Memorial Day?",
+      "options": [
+        "A holiday to honor American workers",
+        "A holiday to honor everyone who has served in the military",
+        "A holiday to honor soldiers who died in military service",
+        "A holiday to celebrate U.S. independence"
+      ],
+      "correct_answer": 2,
+      "explanation": "Official USCIS answer: A holiday to honor soldiers who died in military service. (USCIS 2025 civics test, question 127 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q128",
+      "question": "What is Veterans Day?",
+      "options": [
+        "A holiday to honor people who have served in the U.S. military",
+        "A holiday to honor soldiers who died in military service",
+        "A holiday to honor past presidents",
+        "The country's birthday"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: A holiday to honor people in the (U.S.) military; A holiday to honor people who have served (in the U.S. military). (USCIS 2025 civics test, question 128 of 128.)",
+      "is_pyq": false
+    }
+  ]
+}

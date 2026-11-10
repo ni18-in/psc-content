@@ -1,0 +1,84 @@
+{
+  "subjects": [
+    {
+      "id": "principles_of_government",
+      "name_regional": "Principles of American Government",
+      "name_en": "Principles of American Government",
+      "icon": "auto_stories",
+      "question_count": 15,
+      "chunk_file": "questions_principles_of_government.json"
+    },
+    {
+      "id": "congress",
+      "name_regional": "Congress: Senate and House",
+      "name_en": "Congress: Senate and House",
+      "icon": "gavel",
+      "question_count": 18,
+      "chunk_file": "questions_congress.json"
+    },
+    {
+      "id": "president_executive",
+      "name_regional": "The President and Executive Branch",
+      "name_en": "The President and Executive Branch",
+      "icon": "location_city",
+      "question_count": 14,
+      "chunk_file": "questions_president_executive.json"
+    },
+    {
+      "id": "courts_and_states",
+      "name_regional": "Courts, Federal and State Powers",
+      "name_en": "Courts, Federal and State Powers",
+      "icon": "gavel",
+      "question_count": 11,
+      "chunk_file": "questions_courts_and_states.json"
+    },
+    {
+      "id": "rights_responsibilities",
+      "name_regional": "Rights and Responsibilities",
+      "name_en": "Rights and Responsibilities",
+      "icon": "verified",
+      "question_count": 10,
+      "chunk_file": "questions_rights_responsibilities.json"
+    },
+    {
+      "id": "colonial_independence",
+      "name_regional": "Colonial Period and Independence",
+      "name_en": "Colonial Period and Independence",
+      "icon": "history_edu",
+      "question_count": 17,
+      "chunk_file": "questions_colonial_independence.json"
+    },
+    {
+      "id": "history_1800s",
+      "name_regional": "American History: The 1800s",
+      "name_en": "American History: The 1800s",
+      "icon": "history_edu",
+      "question_count": 10,
+      "chunk_file": "questions_history_1800s.json"
+    },
+    {
+      "id": "recent_history",
+      "name_regional": "Recent American History",
+      "name_en": "Recent American History",
+      "icon": "public",
+      "question_count": 19,
+      "chunk_file": "questions_recent_history.json"
+    },
+    {
+      "id": "symbols_holidays",
+      "name_regional": "Symbols and Holidays",
+      "name_en": "Symbols and Holidays",
+      "icon": "public",
+      "question_count": 10,
+      "chunk_file": "questions_symbols_holidays.json"
+    },
+    {
+      "id": "special_65_20",
+      "name_regional": "65/20 Special Consideration Questions",
+      "name_en": "65/20 Special Consideration Questions",
+      "icon": "verified",
+      "question_count": 19,
+      "chunk_file": "questions_special_65_20.json"
+    }
+  ]
+}

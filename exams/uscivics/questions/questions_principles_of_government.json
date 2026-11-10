@@ -1,0 +1,200 @@
+{
+  "subject_id": "principles_of_government",
+  "questions": [
+    {
+      "id": "uscivics_q001",
+      "question": "What is the form of government of the United States?",
+      "options": [
+        "Confederation of independent countries",
+        "Republic",
+        "Monarchy",
+        "Dictatorship"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: Republic; Constitution-based federal republic; Representative democracy. (USCIS 2025 civics test, question 1 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q002",
+      "question": "What is the supreme law of the land?",
+      "options": [
+        "The Emancipation Proclamation",
+        "The Articles of Confederation",
+        "The Declaration of Independence",
+        "The U.S. Constitution"
+      ],
+      "correct_answer": 3,
+      "explanation": "Official USCIS answer: (U.S.) Constitution. (USCIS 2025 civics test, question 2 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q003",
+      "question": "Name one thing the U.S. Constitution does.",
+      "options": [
+        "Declares independence from Britain",
+        "Forms the government",
+        "Names a president for life",
+        "Sets the prices of goods"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: Forms the government; Defines powers of government; Defines the parts of government; Protects the rights of the people. (USCIS 2025 civics test, question 3 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q004",
+      "question": "The U.S. Constitution starts with the words “We the People.” What does “We the People” mean?",
+      "options": [
+        "Rule by a king",
+        "Self-government",
+        "Government by the military",
+        "Only landowners may govern"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: Self-government; Popular sovereignty; Consent of the governed; People should govern themselves; (Example of) social contract. (USCIS 2025 civics test, question 4 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q005",
+      "question": "How are changes made to the U.S. Constitution?",
+      "options": [
+        "Amendments",
+        "Supreme Court votes",
+        "Executive orders",
+        "State laws"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: Amendments; The amendment process. (USCIS 2025 civics test, question 5 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q006",
+      "question": "What does the Bill of Rights protect?",
+      "options": [
+        "The national budget",
+        "The basic rights of Americans",
+        "The powers of the president",
+        "The borders of the states"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: (The basic) rights of Americans; (The basic) rights of people living in the United States. (USCIS 2025 civics test, question 6 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q007",
+      "question": "How many amendments does the U.S. Constitution have?",
+      "options": [
+        "Twenty-one (21)",
+        "Twenty-seven (27)",
+        "Fifty (50)",
+        "Ten (10)"
+      ],
+      "correct_answer": 1,
+      "explanation": "Official USCIS answer: Twenty-seven (27). The first ten amendments are called the Bill of Rights. (USCIS 2025 civics test, question 7 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q008",
+      "question": "Why is the Declaration of Independence important?",
+      "options": [
+        "It created the three branches of government.",
+        "It ended the Civil War.",
+        "It gave women the right to vote.",
+        "It says America is free from British control."
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: It says America is free from British control.; It says all people are created equal.; It identifies inherent rights.; It identifies individual freedoms.. (USCIS 2025 civics test, question 8 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q009",
+      "question": "What founding document said the American colonies were free from Britain?",
+      "options": [
+        "U.S. Constitution",
+        "Declaration of Independence",
+        "Mayflower Compact",
+        "Federalist Papers"
+      ],
+      "correct_answer": 1,
+      "explanation": "Official USCIS answer: Declaration of Independence. (USCIS 2025 civics test, question 9 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q010",
+      "question": "Name two important ideas from the Declaration of Independence and the U.S. Constitution.",
+      "options": [
+        "Communism and central planning",
+        "Monarchy and nobility",
+        "Equality and liberty",
+        "Colonialism and empire"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: Equality; Liberty; Social contract; Natural rights; Limited government; Self-government. (USCIS 2025 civics test, question 10 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q011",
+      "question": "The words “Life, Liberty, and the pursuit of Happiness” are in what founding document?",
+      "options": [
+        "Declaration of Independence",
+        "Emancipation Proclamation",
+        "U.S. Constitution",
+        "Bill of Rights"
+      ],
+      "correct_answer": 0,
+      "explanation": "Official USCIS answer: Declaration of Independence. (USCIS 2025 civics test, question 11 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q012",
+      "question": "What is the economic system of the United States?",
+      "options": [
+        "Feudalism",
+        "Capitalism",
+        "Socialism",
+        "Communism"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: Capitalism; Free market economy. (USCIS 2025 civics test, question 12 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q013",
+      "question": "What is the rule of law?",
+      "options": [
+        "Laws apply only to citizens.",
+        "The president makes all the laws.",
+        "Judges may ignore the Constitution.",
+        "No one is above the law."
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: Everyone must follow the law.; Leaders must obey the law.; Government must obey the law.; No one is above the law.. (USCIS 2025 civics test, question 13 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q014",
+      "question": "Many documents influenced the U.S. Constitution. Name one.",
+      "options": [
+        "Emancipation Proclamation",
+        "Pledge of Allegiance",
+        "Gettysburg Address",
+        "Articles of Confederation"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: Declaration of Independence; Articles of Confederation; Federalist Papers; Anti-Federalist Papers; Virginia Declaration of Rights; Fundamental Orders of Connecticut; Mayflower Compact; Iroquois Great Law of Peace. (USCIS 2025 civics test, question 14 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q015",
+      "question": "There are three branches of government. Why?",
+      "options": [
+        "So each state has its own president",
+        "So laws can be passed more quickly",
+        "So the military can run the government",
+        "So one part does not become too powerful"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: So one part does not become too powerful; Checks and balances; Separation of powers. (USCIS 2025 civics test, question 15 of 128.)",
+      "is_pyq": false
+    }
+  ]
+}

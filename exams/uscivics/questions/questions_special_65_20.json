@@ -1,0 +1,252 @@
+{
+  "subject_id": "special_65_20",
+  "questions": [
+    {
+      "id": "uscivics_s002",
+      "question": "What is the supreme law of the land?",
+      "options": [
+        "The Emancipation Proclamation",
+        "The Articles of Confederation",
+        "The Declaration of Independence",
+        "The U.S. Constitution"
+      ],
+      "correct_answer": 3,
+      "explanation": "Official USCIS answer: (U.S.) Constitution. (USCIS 2025 civics test, question 2 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s007",
+      "question": "How many amendments does the U.S. Constitution have?",
+      "options": [
+        "Twenty-one (21)",
+        "Twenty-seven (27)",
+        "Fifty (50)",
+        "Ten (10)"
+      ],
+      "correct_answer": 1,
+      "explanation": "Official USCIS answer: Twenty-seven (27). The first ten amendments are called the Bill of Rights. (USCIS 2025 civics test, question 7 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s012",
+      "question": "What is the economic system of the United States?",
+      "options": [
+        "Feudalism",
+        "Capitalism",
+        "Socialism",
+        "Communism"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: Capitalism; Free market economy. (USCIS 2025 civics test, question 12 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s020",
+      "question": "Name one power of the U.S. Congress.",
+      "options": [
+        "Decides if a law goes against the Constitution",
+        "Appoints federal judges",
+        "Declares war",
+        "Vetoes bills"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: Writes laws; Declares war; Makes the federal budget. (USCIS 2025 civics test, question 20 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s030",
+      "question": "What is the name of the Speaker of the House of Representatives now?",
+      "options": [
+        "Paul Ryan",
+        "Kevin McCarthy",
+        "Nancy Pelosi",
+        "Mike Johnson"
+      ],
+      "correct_answer": 3,
+      "explanation": "Correct as of November 2026. This answer changes with elections or appointments, so check uscis.gov/citizenship/testupdates before your interview. (USCIS 2025 civics test, question 30 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s036",
+      "question": "The President of the United States is elected for how many years?",
+      "options": [
+        "Six (6) years",
+        "Four (4) years",
+        "Eight (8) years",
+        "Two (2) years"
+      ],
+      "correct_answer": 1,
+      "explanation": "Official USCIS answer: Four (4) years. (USCIS 2025 civics test, question 36 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s038",
+      "question": "What is the name of the President of the United States now?",
+      "options": [
+        "Joe Biden",
+        "Barack Obama",
+        "Donald Trump",
+        "George W. Bush"
+      ],
+      "correct_answer": 2,
+      "explanation": "Correct as of November 2026. This answer changes with elections or appointments, so check uscis.gov/citizenship/testupdates before your interview. (USCIS 2025 civics test, question 38 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s039",
+      "question": "What is the name of the Vice President of the United States now?",
+      "options": [
+        "JD Vance",
+        "Mike Pence",
+        "Kamala Harris",
+        "Joe Biden"
+      ],
+      "correct_answer": 0,
+      "explanation": "Correct as of November 2026. This answer changes with elections or appointments, so check uscis.gov/citizenship/testupdates before your interview. (USCIS 2025 civics test, question 39 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s044",
+      "question": "Who vetoes bills?",
+      "options": [
+        "The Senate",
+        "The Speaker of the House",
+        "The Supreme Court",
+        "The President"
+      ],
+      "correct_answer": 3,
+      "explanation": "Official USCIS answer: The President (of the United States). (USCIS 2025 civics test, question 44 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s052",
+      "question": "What is the highest court in the United States?",
+      "options": [
+        "State Superior Court",
+        "District Court",
+        "Supreme Court",
+        "Federal Court of Appeals"
+      ],
+      "correct_answer": 2,
+      "explanation": "Official USCIS answer: Supreme Court. (USCIS 2025 civics test, question 52 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s066",
+      "question": "What do we show loyalty to when we say the Pledge of Allegiance?",
+      "options": [
+        "The United States",
+        "The state where you live",
+        "The president",
+        "Congress"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: The United States; The flag. (USCIS 2025 civics test, question 66 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s074",
+      "question": "Who lived in America before the Europeans arrived?",
+      "options": [
+        "The colonists",
+        "American Indians (Native Americans)",
+        "The Pilgrims",
+        "The Founding Fathers"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: American Indians; Native Americans. (USCIS 2025 civics test, question 74 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s078",
+      "question": "Who wrote the Declaration of Independence?",
+      "options": [
+        "Abraham Lincoln",
+        "George Washington",
+        "Thomas Jefferson",
+        "James Madison"
+      ],
+      "correct_answer": 2,
+      "explanation": "Official USCIS answer: (Thomas) Jefferson. (USCIS 2025 civics test, question 78 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s086",
+      "question": "George Washington is famous for many things. Name one.",
+      "options": [
+        "Wrote the Declaration of Independence",
+        "Purchased the Louisiana Territory",
+        "Freed the slaves",
+        "First president of the United States"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: “Father of Our Country”; First president of the United States; General of the Continental Army; President of the Constitutional Convention. (USCIS 2025 civics test, question 86 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s094",
+      "question": "Abraham Lincoln is famous for many things. Name one.",
+      "options": [
+        "First president of the United States",
+        "Purchased the Louisiana Territory",
+        "Freed the slaves (Emancipation Proclamation)",
+        "Wrote the Declaration of Independence"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: Freed the slaves (Emancipation Proclamation); Saved (or preserved) the Union; Led the United States during the Civil War; 16th president of the United States; Delivered the Gettysburg Address. (USCIS 2025 civics test, question 94 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s113",
+      "question": "Martin Luther King, Jr. is famous for many things. Name one.",
+      "options": [
+        "Wrote the U.S. Constitution",
+        "Fought for civil rights",
+        "Was president during the Civil War",
+        "Served as a U.S. senator"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: Fought for civil rights; Worked for equality for all Americans; Worked to ensure that people would “not be judged by the color of their skin, but by the content of their character”. (USCIS 2025 civics test, question 113 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s115",
+      "question": "What major event happened on September 11, 2001 in the United States?",
+      "options": [
+        "Japan attacked Pearl Harbor",
+        "The stock market crashed",
+        "The Persian Gulf War began",
+        "Terrorists attacked the United States"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: Terrorists attacked the United States; Terrorists took over two planes and crashed them into the World Trade Center in New York City; Terrorists took over a plane and crashed into the Pentagon in Arlington, Virginia; Terrorists took over a plane originally aimed at Washington, D.C., and crashed in a field in Pennsylvania. (USCIS 2025 civics test, question 115 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s121",
+      "question": "Why does the flag have 13 stripes?",
+      "options": [
+        "Because the Bill of Rights has 13 amendments",
+        "Because there were 13 original colonies",
+        "Because the Revolutionary War lasted 13 years",
+        "Because there were 13 Founding Fathers"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: (Because there were) 13 original colonies; (Because the stripes) represent the original colonies. (USCIS 2025 civics test, question 121 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_s126",
+      "question": "Name three national U.S. holidays.",
+      "options": [
+        "Valentine's Day, St. Patrick's Day, and New Year's Day",
+        "Halloween, Valentine's Day, and Labor Day",
+        "Memorial Day, Independence Day, and Thanksgiving Day",
+        "Flag Day, Election Day, and Christmas Day"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: New Year’s Day; Martin Luther King, Jr. Day; Presidents Day (Washington’s Birthday); Memorial Day; Juneteenth; Independence Day; Labor Day; Columbus Day; and others listed by USCIS. (USCIS 2025 civics test, question 126 of 128.)",
+      "is_pyq": false
+    }
+  ]
+}

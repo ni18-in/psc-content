@@ -1,0 +1,135 @@
+{
+  "subject_id": "history_1800s",
+  "questions": [
+    {
+      "id": "uscivics_q090",
+      "question": "What territory did the United States buy from France in 1803?",
+      "options": [
+        "Florida",
+        "Texas",
+        "Alaska",
+        "Louisiana Territory"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: Louisiana Territory; Louisiana. (USCIS 2025 civics test, question 90 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q091",
+      "question": "Name one war fought by the United States in the 1800s.",
+      "options": [
+        "American Revolution",
+        "Korean War",
+        "Mexican-American War",
+        "World War I"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: War of 1812; Mexican-American War; Civil War; Spanish-American War. (USCIS 2025 civics test, question 91 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q092",
+      "question": "Name the U.S. war between the North and the South.",
+      "options": [
+        "The War of 1812",
+        "The Mexican-American War",
+        "The Revolutionary War",
+        "The Civil War"
+      ],
+      "correct_answer": 3,
+      "explanation": "Official USCIS answer: The Civil War. (USCIS 2025 civics test, question 92 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q093",
+      "question": "The Civil War had many important events. Name one.",
+      "options": [
+        "Battle of Bunker Hill",
+        "Battle of Gettysburg",
+        "Battle of Yorktown",
+        "Bombing of Pearl Harbor"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: (Battle of) Fort Sumter; Emancipation Proclamation; (Battle of) Vicksburg; (Battle of) Gettysburg; Sherman’s March; (Surrender at) Appomattox; (Battle of) Antietam/Sharpsburg; Lincoln was assassinated.. (USCIS 2025 civics test, question 93 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q094",
+      "question": "Abraham Lincoln is famous for many things. Name one.",
+      "options": [
+        "First president of the United States",
+        "Purchased the Louisiana Territory",
+        "Freed the slaves (Emancipation Proclamation)",
+        "Wrote the Declaration of Independence"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: Freed the slaves (Emancipation Proclamation); Saved (or preserved) the Union; Led the United States during the Civil War; 16th president of the United States; Delivered the Gettysburg Address. (USCIS 2025 civics test, question 94 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q095",
+      "question": "What did the Emancipation Proclamation do?",
+      "options": [
+        "Freed slaves in the Confederate states",
+        "Declared independence from Britain",
+        "Ended the Revolutionary War",
+        "Gave women the right to vote"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: Freed the slaves; Freed slaves in the Confederacy; Freed slaves in the Confederate states; Freed slaves in most Southern states. (USCIS 2025 civics test, question 95 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q096",
+      "question": "What U.S. war ended slavery?",
+      "options": [
+        "The Spanish-American War",
+        "The Civil War",
+        "The Revolutionary War",
+        "The War of 1812"
+      ],
+      "correct_answer": 1,
+      "explanation": "Official USCIS answer: The Civil War. (USCIS 2025 civics test, question 96 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q097",
+      "question": "What amendment says all persons born or naturalized in the United States, and subject to the jurisdiction thereof, are U.S. citizens?",
+      "options": [
+        "14th Amendment",
+        "1st Amendment",
+        "10th Amendment",
+        "19th Amendment"
+      ],
+      "correct_answer": 0,
+      "explanation": "Official USCIS answer: 14th Amendment. (USCIS 2025 civics test, question 97 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q098",
+      "question": "When did all men get the right to vote?",
+      "options": [
+        "After the Civil War",
+        "After the American Revolution",
+        "After World War II",
+        "After World War I"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: After the Civil War; During Reconstruction; (With the) 15th Amendment; 1870. The 15th Amendment was ratified in 1870. (USCIS 2025 civics test, question 98 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q099",
+      "question": "Name one leader of the women’s rights movement in the 1800s.",
+      "options": [
+        "Susan B. Anthony",
+        "Rosa Parks",
+        "Eleanor Roosevelt",
+        "Betsy Ross"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: Susan B. Anthony; Elizabeth Cady Stanton; Sojourner Truth; Harriet Tubman; Lucretia Mott; Lucy Stone. (USCIS 2025 civics test, question 99 of 128.)",
+      "is_pyq": false
+    }
+  ]
+}

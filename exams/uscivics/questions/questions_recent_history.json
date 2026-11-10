@@ -1,0 +1,252 @@
+{
+  "subject_id": "recent_history",
+  "questions": [
+    {
+      "id": "uscivics_q100",
+      "question": "Name one war fought by the United States in the 1900s.",
+      "options": [
+        "War of 1812",
+        "Mexican-American War",
+        "World War II",
+        "Civil War"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: World War I; World War II; Korean War; Vietnam War; (Persian) Gulf War. (USCIS 2025 civics test, question 100 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q101",
+      "question": "Why did the United States enter World War I?",
+      "options": [
+        "Because of the bombing of Pearl Harbor",
+        "To stop the spread of communism",
+        "Because Germany attacked U.S. (civilian) ships",
+        "To force the Iraqi military from Kuwait"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: Because Germany attacked U.S. (civilian) ships; To support the Allied Powers (England, France, Italy, and Russia); To oppose the Central Powers (Germany, Austria-Hungary, the Ottoman Empire, and Bulgaria). (USCIS 2025 civics test, question 101 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q102",
+      "question": "When did all women get the right to vote?",
+      "options": [
+        "1870",
+        "1965",
+        "1776",
+        "1920"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: 1920; After World War I; (With the) 19th Amendment. The 19th Amendment was ratified in 1920. (USCIS 2025 civics test, question 102 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q103",
+      "question": "What was the Great Depression?",
+      "options": [
+        "A flu pandemic in 1918",
+        "A war between the North and the South",
+        "Longest economic recession in modern history",
+        "A period of westward expansion"
+      ],
+      "correct_answer": 2,
+      "explanation": "Official USCIS answer: Longest economic recession in modern history. (USCIS 2025 civics test, question 103 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q104",
+      "question": "When did the Great Depression start?",
+      "options": [
+        "The end of World War II in 1945",
+        "The stock market crash of 1929",
+        "The attack on Pearl Harbor in 1941",
+        "The start of World War I in 1914"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: The Great Crash (1929); Stock market crash of 1929. (USCIS 2025 civics test, question 104 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q105",
+      "question": "Who was president during the Great Depression and World War II?",
+      "options": [
+        "Dwight Eisenhower",
+        "Woodrow Wilson",
+        "Franklin Roosevelt",
+        "Theodore Roosevelt"
+      ],
+      "correct_answer": 2,
+      "explanation": "Official USCIS answer: (Franklin) Roosevelt. (USCIS 2025 civics test, question 105 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q106",
+      "question": "Why did the United States enter World War II?",
+      "options": [
+        "To stop the spread of communism",
+        "The bombing of Pearl Harbor",
+        "To force the Iraqi military from Kuwait",
+        "To win independence from Britain"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: (Bombing of) Pearl Harbor; Japanese attacked Pearl Harbor; To support the Allied Powers (England, France, and Russia); To oppose the Axis Powers (Germany, Italy, and Japan). (USCIS 2025 civics test, question 106 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q107",
+      "question": "Dwight Eisenhower is famous for many things. Name one.",
+      "options": [
+        "President during the Civil War",
+        "Wrote the Declaration of Independence",
+        "President during the Great Depression",
+        "General during World War II"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: General during World War II; President at the end of (during) the Korean War; 34th president of the United States; Signed the Federal-Aid Highway Act of 1956 (Created the Interstate System). (USCIS 2025 civics test, question 107 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q108",
+      "question": "Who was the United States’ main rival during the Cold War?",
+      "options": [
+        "Japan",
+        "Great Britain",
+        "Soviet Union",
+        "Germany"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: Soviet Union; USSR; Russia. (USCIS 2025 civics test, question 108 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q109",
+      "question": "During the Cold War, what was one main concern of the United States?",
+      "options": [
+        "Communism",
+        "Taxation without representation",
+        "The Great Depression",
+        "Slavery"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: Communism; Nuclear war. (USCIS 2025 civics test, question 109 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q110",
+      "question": "Why did the United States enter the Korean War?",
+      "options": [
+        "Because of the bombing of Pearl Harbor",
+        "To force the Iraqi military from Kuwait",
+        "To stop the spread of communism",
+        "To win independence from Britain"
+      ],
+      "correct_answer": 2,
+      "explanation": "Official USCIS answer: To stop the spread of communism. (USCIS 2025 civics test, question 110 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q111",
+      "question": "Why did the United States enter the Vietnam War?",
+      "options": [
+        "To end slavery",
+        "To stop the spread of communism",
+        "Because of the September 11, 2001 attacks",
+        "Because Germany attacked U.S. ships"
+      ],
+      "correct_answer": 1,
+      "explanation": "Official USCIS answer: To stop the spread of communism. (USCIS 2025 civics test, question 111 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q112",
+      "question": "What did the civil rights movement do?",
+      "options": [
+        "Fought to end the Great Depression",
+        "Fought to end racial discrimination",
+        "Fought for independence from Britain",
+        "Fought to stop the spread of communism"
+      ],
+      "correct_answer": 1,
+      "explanation": "Official USCIS answer: Fought to end racial discrimination. (USCIS 2025 civics test, question 112 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q113",
+      "question": "Martin Luther King, Jr. is famous for many things. Name one.",
+      "options": [
+        "Wrote the U.S. Constitution",
+        "Fought for civil rights",
+        "Was president during the Civil War",
+        "Served as a U.S. senator"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: Fought for civil rights; Worked for equality for all Americans; Worked to ensure that people would “not be judged by the color of their skin, but by the content of their character”. (USCIS 2025 civics test, question 113 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q114",
+      "question": "Why did the United States enter the Persian Gulf War?",
+      "options": [
+        "Because Germany attacked U.S. ships",
+        "To stop the spread of communism",
+        "Because of the bombing of Pearl Harbor",
+        "To force the Iraqi military from Kuwait"
+      ],
+      "correct_answer": 3,
+      "explanation": "Official USCIS answer: To force the Iraqi military from Kuwait. (USCIS 2025 civics test, question 114 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q115",
+      "question": "What major event happened on September 11, 2001 in the United States?",
+      "options": [
+        "Japan attacked Pearl Harbor",
+        "The stock market crashed",
+        "The Persian Gulf War began",
+        "Terrorists attacked the United States"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: Terrorists attacked the United States; Terrorists took over two planes and crashed them into the World Trade Center in New York City; Terrorists took over a plane and crashed into the Pentagon in Arlington, Virginia; Terrorists took over a plane originally aimed at Washington, D.C., and crashed in a field in Pennsylvania. (USCIS 2025 civics test, question 115 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q116",
+      "question": "Name one U.S. military conflict after the September 11, 2001 attacks.",
+      "options": [
+        "Persian Gulf War",
+        "Vietnam War",
+        "War in Afghanistan",
+        "Korean War"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: (Global) War on Terror; War in Afghanistan; War in Iraq. (USCIS 2025 civics test, question 116 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q117",
+      "question": "Name one American Indian tribe in the United States.",
+      "options": [
+        "Inca",
+        "Aztec",
+        "Maya",
+        "Cherokee"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: Apache; Blackfeet; Cayuga; Cherokee; Cheyenne; Chippewa; Choctaw; Creek; and others listed by USCIS. (USCIS 2025 civics test, question 117 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q118",
+      "question": "Name one example of an American innovation.",
+      "options": [
+        "Paper",
+        "Printing press",
+        "Gunpowder",
+        "Light bulb"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: Light bulb; Automobile (cars, internal combustion engine); Skyscrapers; Airplane; Assembly line; Landing on the moon; Integrated circuit (IC). (USCIS 2025 civics test, question 118 of 128.)",
+      "is_pyq": false
+    }
+  ]
+}

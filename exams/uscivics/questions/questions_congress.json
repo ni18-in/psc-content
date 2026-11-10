@@ -1,0 +1,239 @@
+{
+  "subject_id": "congress",
+  "questions": [
+    {
+      "id": "uscivics_q016",
+      "question": "Name the three branches of government.",
+      "options": [
+        "Senate, House, and Cabinet",
+        "Army, Navy, and Air Force",
+        "Federal, state, and local",
+        "Legislative, executive, and judicial"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: Legislative, executive, and judicial; Congress, president, and the courts. (USCIS 2025 civics test, question 16 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q017",
+      "question": "The President of the United States is in charge of which branch of government?",
+      "options": [
+        "Military branch",
+        "Legislative branch",
+        "Executive branch",
+        "Judicial branch"
+      ],
+      "correct_answer": 2,
+      "explanation": "Official USCIS answer: Executive branch. (USCIS 2025 civics test, question 17 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q018",
+      "question": "What part of the federal government writes laws?",
+      "options": [
+        "Congress",
+        "The Supreme Court",
+        "The President's Cabinet",
+        "State governors"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: (U.S.) Congress; (U.S. or national) legislature; Legislative branch. (USCIS 2025 civics test, question 18 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q019",
+      "question": "What are the two parts of the U.S. Congress?",
+      "options": [
+        "House of Lords and House of Commons",
+        "Senate and Supreme Court",
+        "House of Representatives and Cabinet",
+        "Senate and House of Representatives"
+      ],
+      "correct_answer": 3,
+      "explanation": "Official USCIS answer: Senate and House (of Representatives). (USCIS 2025 civics test, question 19 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q020",
+      "question": "Name one power of the U.S. Congress.",
+      "options": [
+        "Decides if a law goes against the Constitution",
+        "Appoints federal judges",
+        "Declares war",
+        "Vetoes bills"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: Writes laws; Declares war; Makes the federal budget. (USCIS 2025 civics test, question 20 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q021",
+      "question": "How many U.S. senators are there?",
+      "options": [
+        "Five hundred thirty-eight (538)",
+        "One hundred (100)",
+        "Fifty (50)",
+        "Four hundred thirty-five (435)"
+      ],
+      "correct_answer": 1,
+      "explanation": "Official USCIS answer: One hundred (100). Each of the 50 states has two senators. (USCIS 2025 civics test, question 21 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q022",
+      "question": "How long is a term for a U.S. senator?",
+      "options": [
+        "Six (6) years",
+        "Two (2) years",
+        "For life",
+        "Four (4) years"
+      ],
+      "correct_answer": 0,
+      "explanation": "Official USCIS answer: Six (6) years. (USCIS 2025 civics test, question 22 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q024",
+      "question": "How many voting members are in the House of Representatives?",
+      "options": [
+        "Four hundred thirty-five (435)",
+        "One hundred (100)",
+        "Five hundred thirty-eight (538)",
+        "Two hundred seventy (270)"
+      ],
+      "correct_answer": 0,
+      "explanation": "Official USCIS answer: Four hundred thirty-five (435). (USCIS 2025 civics test, question 24 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q025",
+      "question": "How long is a term for a member of the House of Representatives?",
+      "options": [
+        "Eight (8) years",
+        "Six (6) years",
+        "Two (2) years",
+        "Four (4) years"
+      ],
+      "correct_answer": 2,
+      "explanation": "Official USCIS answer: Two (2) years. (USCIS 2025 civics test, question 25 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q026",
+      "question": "Why do U.S. representatives serve shorter terms than U.S. senators?",
+      "options": [
+        "Because there are fewer representatives",
+        "Because the president appoints them",
+        "To more closely follow public opinion",
+        "Because they are paid less"
+      ],
+      "correct_answer": 2,
+      "explanation": "Official USCIS answer: To more closely follow public opinion. (USCIS 2025 civics test, question 26 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q027",
+      "question": "How many senators does each state have?",
+      "options": [
+        "One (1)",
+        "Two (2)",
+        "It depends on the state's population",
+        "Four (4)"
+      ],
+      "correct_answer": 1,
+      "explanation": "Official USCIS answer: Two (2). (USCIS 2025 civics test, question 27 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q028",
+      "question": "Why does each state have two senators?",
+      "options": [
+        "Because the president chooses them",
+        "Because each state has two political parties",
+        "Equal representation (for small states)",
+        "Because of the state's population"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: Equal representation (for small states); The Great Compromise (Connecticut Compromise). (USCIS 2025 civics test, question 28 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q030",
+      "question": "What is the name of the Speaker of the House of Representatives now?",
+      "options": [
+        "Paul Ryan",
+        "Kevin McCarthy",
+        "Nancy Pelosi",
+        "Mike Johnson"
+      ],
+      "correct_answer": 3,
+      "explanation": "Correct as of November 2026. This answer changes with elections or appointments, so check uscis.gov/citizenship/testupdates before your interview. (USCIS 2025 civics test, question 30 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q031",
+      "question": "Who does a U.S. senator represent?",
+      "options": [
+        "People in one congressional district only",
+        "The governor of their state",
+        "Only the people who voted for them",
+        "People of their state"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: Citizens of their state; People of their state. (USCIS 2025 civics test, question 31 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q032",
+      "question": "Who elects U.S. senators?",
+      "options": [
+        "Citizens from their state",
+        "The Electoral College",
+        "The state legislature",
+        "The governor"
+      ],
+      "correct_answer": 0,
+      "explanation": "Official USCIS answer: Citizens from their state. (USCIS 2025 civics test, question 32 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q033",
+      "question": "Who does a member of the House of Representatives represent?",
+      "options": [
+        "People in their congressional district",
+        "The state legislature",
+        "Only members of their political party",
+        "All people in the United States"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: Citizens in their (congressional) district; Citizens in their district; People from their (congressional) district; People in their district. (USCIS 2025 civics test, question 33 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q034",
+      "question": "Who elects members of the House of Representatives?",
+      "options": [
+        "Citizens from their congressional district",
+        "State governors",
+        "The Senate",
+        "The Electoral College"
+      ],
+      "correct_answer": 0,
+      "explanation": "Official USCIS answer: Citizens from their (congressional) district. (USCIS 2025 civics test, question 34 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q035",
+      "question": "Some states have more representatives than other states. Why?",
+      "options": [
+        "Because of the state's population",
+        "Because they pay more taxes",
+        "Because they joined the Union earlier",
+        "Because of the state's land area"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: (Because of) the state’s population; (Because) they have more people; (Because) some states have more people. (USCIS 2025 civics test, question 35 of 128.)",
+      "is_pyq": false
+    }
+  ]
+}

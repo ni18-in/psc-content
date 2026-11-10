@@ -1,0 +1,135 @@
+{
+  "subject_id": "rights_responsibilities",
+  "questions": [
+    {
+      "id": "uscivics_q063",
+      "question": "There are four amendments to the U.S. Constitution about who can vote. Describe one of them.",
+      "options": [
+        "Citizens eighteen (18) and older can vote.",
+        "Only citizens born in the United States can vote.",
+        "Only citizens who own land can vote.",
+        "Citizens must pay a poll tax to vote."
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: Citizens eighteen (18) and older (can vote).; You don’t have to pay (a poll tax) to vote.; Any citizen can vote. (Women and men can vote.); A male citizen of any race (can vote).. (USCIS 2025 civics test, question 63 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q064",
+      "question": "Who can vote in federal elections, run for federal office, and serve on a jury in the United States?",
+      "options": [
+        "U.S. citizens",
+        "All residents of the United States",
+        "Anyone who pays taxes",
+        "Lawful permanent residents"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: Citizens; Citizens of the United States; U.S. citizens. (USCIS 2025 civics test, question 64 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q065",
+      "question": "What are three rights of everyone living in the United States?",
+      "options": [
+        "Voting in federal elections, running for federal office, and serving on a jury",
+        "Freedom of speech, freedom of religion, and freedom of assembly",
+        "Free housing, free health care, and a guaranteed job",
+        "A U.S. passport, the right to vote, and freedom of speech"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: Freedom of expression; Freedom of speech; Freedom of assembly; Freedom to petition the government; Freedom of religion; The right to bear arms. (USCIS 2025 civics test, question 65 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q066",
+      "question": "What do we show loyalty to when we say the Pledge of Allegiance?",
+      "options": [
+        "The United States",
+        "The state where you live",
+        "The president",
+        "Congress"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: The United States; The flag. (USCIS 2025 civics test, question 66 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q067",
+      "question": "Name two promises that new citizens make in the Oath of Allegiance.",
+      "options": [
+        "Give up loyalty to other countries and defend the U.S. Constitution",
+        "Vote in every election and join a political party",
+        "Never travel outside the United States and speak only English",
+        "Keep loyalty to their former country and obey its laws"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: Give up loyalty to other countries; Defend the (U.S.) Constitution; Obey the laws of the United States; Serve in the military (if needed); Serve (help, do important work for) the nation (if needed); Be loyal to the United States. (USCIS 2025 civics test, question 67 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q068",
+      "question": "How can people become United States citizens?",
+      "options": [
+        "Pay federal taxes for five years",
+        "Get a driver's license",
+        "Naturalize",
+        "Buy property in the United States"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: Be born in the United States, under the conditions set by the 14th Amendment; Naturalize; Derive citizenship (under conditions set by Congress). (USCIS 2025 civics test, question 68 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q069",
+      "question": "What are two examples of civic participation in the United States?",
+      "options": [
+        "Get a driver's license and open a bank account",
+        "Pay rent and buy groceries",
+        "Watch television and travel",
+        "Vote and run for office"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: Vote; Run for office; Join a political party; Help with a campaign; Join a civic group; Join a community group; Give an elected official your opinion (on an issue); Contact elected officials; and others listed by USCIS. (USCIS 2025 civics test, question 69 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q070",
+      "question": "What is one way Americans can serve their country?",
+      "options": [
+        "Refuse to pay taxes",
+        "Serve in the military",
+        "Ignore elections",
+        "Avoid jury duty"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: Vote; Pay taxes; Obey the law; Serve in the military; Run for office; Work for local, state, or federal government. (USCIS 2025 civics test, question 70 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q071",
+      "question": "Why is it important to pay federal taxes?",
+      "options": [
+        "To earn the right to vote",
+        "Required by law",
+        "To avoid serving on a jury",
+        "To become a citizen faster"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: Required by law; All people pay to fund the federal government; Required by the (U.S.) Constitution (16th Amendment); Civic duty. (USCIS 2025 civics test, question 71 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q072",
+      "question": "It is important for all men age 18 through 25 to register for the Selective Service. Name one reason why.",
+      "options": [
+        "It is required in order to vote",
+        "It replaces paying federal taxes",
+        "It gives men a driver's license",
+        "Makes the draft fair, if needed"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: Required by law; Civic duty; Makes the draft fair, if needed. (USCIS 2025 civics test, question 72 of 128.)",
+      "is_pyq": false
+    }
+  ]
+}

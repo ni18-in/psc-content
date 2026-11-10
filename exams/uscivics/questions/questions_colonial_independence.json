@@ -1,0 +1,226 @@
+{
+  "subject_id": "colonial_independence",
+  "questions": [
+    {
+      "id": "uscivics_q073",
+      "question": "The colonists came to America for many reasons. Name one.",
+      "options": [
+        "Religious freedom",
+        "To build the transcontinental railroad",
+        "To join the British army",
+        "To fight in the Civil War"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: Freedom; Political liberty; Religious freedom; Economic opportunity; Escape persecution. (USCIS 2025 civics test, question 73 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q074",
+      "question": "Who lived in America before the Europeans arrived?",
+      "options": [
+        "The colonists",
+        "American Indians (Native Americans)",
+        "The Pilgrims",
+        "The Founding Fathers"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: American Indians; Native Americans. (USCIS 2025 civics test, question 74 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q075",
+      "question": "What group of people was taken and sold as slaves?",
+      "options": [
+        "The Spanish",
+        "Africans",
+        "The French",
+        "The Dutch"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: Africans; People from Africa. (USCIS 2025 civics test, question 75 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q076",
+      "question": "What war did the Americans fight to win independence from Britain?",
+      "options": [
+        "American Revolution (Revolutionary War)",
+        "French and Indian War",
+        "Civil War",
+        "War of 1812"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: American Revolution; The (American) Revolutionary War; War for (American) Independence. (USCIS 2025 civics test, question 76 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q077",
+      "question": "Name one reason why the Americans declared independence from Britain.",
+      "options": [
+        "To end slavery",
+        "Taxation without representation",
+        "Because of the Louisiana Purchase",
+        "To stop the spread of communism"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: High taxes; Taxation without representation; British soldiers stayed in Americans’ houses (boarding, quartering); They did not have self-government; Boston Massacre; Boston Tea Party (Tea Act); Stamp Act; Sugar Act; and others listed by USCIS. (USCIS 2025 civics test, question 77 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q078",
+      "question": "Who wrote the Declaration of Independence?",
+      "options": [
+        "Abraham Lincoln",
+        "George Washington",
+        "Thomas Jefferson",
+        "James Madison"
+      ],
+      "correct_answer": 2,
+      "explanation": "Official USCIS answer: (Thomas) Jefferson. (USCIS 2025 civics test, question 78 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q079",
+      "question": "When was the Declaration of Independence adopted?",
+      "options": [
+        "July 4, 1787",
+        "January 1, 1863",
+        "July 4, 1776",
+        "September 17, 1787"
+      ],
+      "correct_answer": 2,
+      "explanation": "Official USCIS answer: July 4, 1776. (USCIS 2025 civics test, question 79 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q080",
+      "question": "The American Revolution had many important events. Name one.",
+      "options": [
+        "Battle of Yorktown",
+        "Attack on Pearl Harbor",
+        "Battle of Antietam",
+        "Battle of Gettysburg"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: (Battle of) Bunker Hill; Declaration of Independence; Washington Crossing the Delaware (Battle of Trenton); (Battle of) Saratoga; Valley Forge (Encampment); (Battle of) Yorktown (British surrender at Yorktown). (USCIS 2025 civics test, question 80 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q081",
+      "question": "There were 13 original states. Name five.",
+      "options": [
+        "New York, New Jersey, Pennsylvania, Delaware, and Maryland",
+        "New York, Vermont, Kentucky, Texas, and California",
+        "Virginia, Georgia, Florida, Ohio, and Maine",
+        "Massachusetts, Maine, Vermont, Ohio, and Michigan"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: New Hampshire; Massachusetts; Rhode Island; Connecticut; New York; New Jersey; Pennsylvania; Delaware; and others listed by USCIS. (USCIS 2025 civics test, question 81 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q082",
+      "question": "What founding document was written in 1787?",
+      "options": [
+        "Emancipation Proclamation",
+        "U.S. Constitution",
+        "Declaration of Independence",
+        "Articles of Confederation"
+      ],
+      "correct_answer": 1,
+      "explanation": "Official USCIS answer: (U.S.) Constitution. (USCIS 2025 civics test, question 82 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q083",
+      "question": "The Federalist Papers supported the passage of the U.S. Constitution. Name one of the writers.",
+      "options": [
+        "Benjamin Franklin",
+        "George Washington",
+        "James Madison",
+        "Thomas Jefferson"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: (James) Madison; (Alexander) Hamilton; (John) Jay; Publius. (USCIS 2025 civics test, question 83 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q084",
+      "question": "Why were the Federalist Papers important?",
+      "options": [
+        "They ended slavery.",
+        "They set up the first national bank.",
+        "They declared independence from Britain.",
+        "They helped people understand the U.S. Constitution."
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: They helped people understand the (U.S.) Constitution.; They supported passing the (U.S.) Constitution.. (USCIS 2025 civics test, question 84 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q085",
+      "question": "Benjamin Franklin is famous for many things. Name one.",
+      "options": [
+        "First president of the United States",
+        "Third president of the United States",
+        "General of the Continental Army",
+        "First Postmaster General of the United States"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: Founded the first free public libraries; First Postmaster General of the United States; Helped write the Declaration of Independence; Inventor; U.S. diplomat. (USCIS 2025 civics test, question 85 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q086",
+      "question": "George Washington is famous for many things. Name one.",
+      "options": [
+        "Wrote the Declaration of Independence",
+        "Purchased the Louisiana Territory",
+        "Freed the slaves",
+        "First president of the United States"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: “Father of Our Country”; First president of the United States; General of the Continental Army; President of the Constitutional Convention. (USCIS 2025 civics test, question 86 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q087",
+      "question": "Thomas Jefferson is famous for many things. Name one.",
+      "options": [
+        "General of the Continental Army",
+        "Writer of the Declaration of Independence",
+        "First Secretary of the Treasury",
+        "First president of the United States"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: Writer of the Declaration of Independence; Third president of the United States; Doubled the size of the United States (Louisiana Purchase); First Secretary of State; Founded the University of Virginia; Writer of the Virginia Statute on Religious Freedom. (USCIS 2025 civics test, question 87 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q088",
+      "question": "James Madison is famous for many things. Name one.",
+      "options": [
+        "\"Father of Our Country\"",
+        "\"Father of the Constitution\"",
+        "First Secretary of the Treasury",
+        "Writer of the Declaration of Independence"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: “Father of the Constitution”; Fourth president of the United States; President during the War of 1812; One of the writers of the Federalist Papers. (USCIS 2025 civics test, question 88 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q089",
+      "question": "Alexander Hamilton is famous for many things. Name one.",
+      "options": [
+        "\"Father of the Constitution\"",
+        "Third president of the United States",
+        "First Secretary of the Treasury",
+        "First Postmaster General of the United States"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: First Secretary of the Treasury; One of the writers of the Federalist Papers; Helped establish the First Bank of the United States; Aide to General George Washington; Member of the Continental Congress. (USCIS 2025 civics test, question 89 of 128.)",
+      "is_pyq": false
+    }
+  ]
+}

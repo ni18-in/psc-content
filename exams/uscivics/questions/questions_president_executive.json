@@ -1,0 +1,187 @@
+{
+  "subject_id": "president_executive",
+  "questions": [
+    {
+      "id": "uscivics_q036",
+      "question": "The President of the United States is elected for how many years?",
+      "options": [
+        "Six (6) years",
+        "Four (4) years",
+        "Eight (8) years",
+        "Two (2) years"
+      ],
+      "correct_answer": 1,
+      "explanation": "Official USCIS answer: Four (4) years. (USCIS 2025 civics test, question 36 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q037",
+      "question": "The President of the United States can serve only two terms. Why?",
+      "options": [
+        "Because of the 10th Amendment",
+        "Because of the Electoral College",
+        "Because of the Bill of Rights",
+        "Because of the 22nd Amendment"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: (Because of) the 22nd Amendment; To keep the president from becoming too powerful. (USCIS 2025 civics test, question 37 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q038",
+      "question": "What is the name of the President of the United States now?",
+      "options": [
+        "Joe Biden",
+        "Barack Obama",
+        "Donald Trump",
+        "George W. Bush"
+      ],
+      "correct_answer": 2,
+      "explanation": "Correct as of November 2026. This answer changes with elections or appointments, so check uscis.gov/citizenship/testupdates before your interview. (USCIS 2025 civics test, question 38 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q039",
+      "question": "What is the name of the Vice President of the United States now?",
+      "options": [
+        "JD Vance",
+        "Mike Pence",
+        "Kamala Harris",
+        "Joe Biden"
+      ],
+      "correct_answer": 0,
+      "explanation": "Correct as of November 2026. This answer changes with elections or appointments, so check uscis.gov/citizenship/testupdates before your interview. (USCIS 2025 civics test, question 39 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q040",
+      "question": "If the president can no longer serve, who becomes president?",
+      "options": [
+        "The Vice President",
+        "The Speaker of the House",
+        "The Secretary of State",
+        "The Chief Justice"
+      ],
+      "correct_answer": 0,
+      "explanation": "Official USCIS answer: The Vice President (of the United States). (USCIS 2025 civics test, question 40 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q041",
+      "question": "Name one power of the president.",
+      "options": [
+        "Declares war",
+        "Writes laws",
+        "Makes the federal budget",
+        "Vetoes bills"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: Signs bills into law; Vetoes bills; Enforces laws; Commander in Chief (of the military); Chief diplomat; Appoints federal judges. (USCIS 2025 civics test, question 41 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q042",
+      "question": "Who is Commander in Chief of the U.S. military?",
+      "options": [
+        "The Speaker of the House",
+        "The President",
+        "The highest-ranking general",
+        "The Secretary of War (Defense)"
+      ],
+      "correct_answer": 1,
+      "explanation": "Official USCIS answer: The President (of the United States). (USCIS 2025 civics test, question 42 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q043",
+      "question": "Who signs bills to become laws?",
+      "options": [
+        "The Vice President",
+        "The Speaker of the House",
+        "The Chief Justice",
+        "The President"
+      ],
+      "correct_answer": 3,
+      "explanation": "Official USCIS answer: The President (of the United States). (USCIS 2025 civics test, question 43 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q044",
+      "question": "Who vetoes bills?",
+      "options": [
+        "The Senate",
+        "The Speaker of the House",
+        "The Supreme Court",
+        "The President"
+      ],
+      "correct_answer": 3,
+      "explanation": "Official USCIS answer: The President (of the United States). (USCIS 2025 civics test, question 44 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q045",
+      "question": "Who appoints federal judges?",
+      "options": [
+        "State governors",
+        "The President",
+        "The House of Representatives",
+        "The Chief Justice"
+      ],
+      "correct_answer": 1,
+      "explanation": "Official USCIS answer: The President (of the United States). (USCIS 2025 civics test, question 45 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q046",
+      "question": "The executive branch has many parts. Name one.",
+      "options": [
+        "Cabinet",
+        "Supreme Court",
+        "House of Representatives",
+        "Senate"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: President (of the United States); Cabinet; Federal departments and agencies. (USCIS 2025 civics test, question 46 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q047",
+      "question": "What does the President’s Cabinet do?",
+      "options": [
+        "Advises the President",
+        "Decides court cases",
+        "Elects the president",
+        "Writes federal laws"
+      ],
+      "correct_answer": 0,
+      "explanation": "Official USCIS answer: Advises the President (of the United States). (USCIS 2025 civics test, question 47 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q048",
+      "question": "What are two Cabinet-level positions?",
+      "options": [
+        "Governor and Mayor",
+        "Chief Justice and Speaker of the House",
+        "Senate Majority Leader and Secretary of State",
+        "Secretary of State and Attorney General"
+      ],
+      "correct_answer": 3,
+      "explanation": "USCIS accepts any of these answers: Attorney General; Secretary of Agriculture; Secretary of Commerce; Secretary of Education; Secretary of Energy; Secretary of Health and Human Services; Secretary of Homeland Security; Secretary of Housing and Urban Development; and others listed by USCIS. (USCIS 2025 civics test, question 48 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q049",
+      "question": "Why is the Electoral College important?",
+      "options": [
+        "It writes the federal budget.",
+        "It decides who is elected to Congress.",
+        "It decides who is elected president.",
+        "It confirms Supreme Court justices."
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: It decides who is elected president.; It provides a compromise between the popular election of the president and congressional selection.. (USCIS 2025 civics test, question 49 of 128.)",
+      "is_pyq": false
+    }
+  ]
+}

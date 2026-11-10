@@ -1,0 +1,19 @@
+{
+  "exam_id": "uscivics",
+  "content_version": "1.0.0",
+  "last_updated": "2026-11-10T00:00:00Z",
+  "source": "USCIS form M-1778 (09/25): 128 Civics Questions and Answers (2025 version)",
+  "source_url": "https://www.uscis.gov/sites/default/files/document/questions-and-answers/2025-Civics-Test-128-Questions-and-Answers.pdf",
+  "chunks": [
+    "questions_principles_of_government.json",
+    "questions_congress.json",
+    "questions_president_executive.json",
+    "questions_courts_and_states.json",
+    "questions_rights_responsibilities.json",
+    "questions_colonial_independence.json",
+    "questions_history_1800s.json",
+    "questions_recent_history.json",
+    "questions_symbols_holidays.json",
+    "questions_special_65_20.json"
+  ]
+}

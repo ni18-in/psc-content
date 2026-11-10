@@ -1,0 +1,148 @@
+{
+  "subject_id": "courts_and_states",
+  "questions": [
+    {
+      "id": "uscivics_q050",
+      "question": "What is one part of the judicial branch?",
+      "options": [
+        "Supreme Court",
+        "Congress",
+        "Cabinet",
+        "Electoral College"
+      ],
+      "correct_answer": 0,
+      "explanation": "USCIS accepts any of these answers: Supreme Court; Federal Courts. (USCIS 2025 civics test, question 50 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q051",
+      "question": "What does the judicial branch do?",
+      "options": [
+        "Enforces laws",
+        "Reviews laws",
+        "Declares war",
+        "Writes laws"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: Reviews laws; Explains laws; Resolves disputes (disagreements) about the law; Decides if a law goes against the (U.S.) Constitution. (USCIS 2025 civics test, question 51 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q052",
+      "question": "What is the highest court in the United States?",
+      "options": [
+        "State Superior Court",
+        "District Court",
+        "Supreme Court",
+        "Federal Court of Appeals"
+      ],
+      "correct_answer": 2,
+      "explanation": "Official USCIS answer: Supreme Court. (USCIS 2025 civics test, question 52 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q053",
+      "question": "How many seats are on the Supreme Court?",
+      "options": [
+        "Seven (7)",
+        "Twelve (12)",
+        "Eleven (11)",
+        "Nine (9)"
+      ],
+      "correct_answer": 3,
+      "explanation": "Official USCIS answer: Nine (9). (USCIS 2025 civics test, question 53 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q054",
+      "question": "How many Supreme Court justices are usually needed to decide a case?",
+      "options": [
+        "Nine (9)",
+        "Three (3)",
+        "Seven (7)",
+        "Five (5)"
+      ],
+      "correct_answer": 3,
+      "explanation": "Official USCIS answer: Five (5). Five is a majority of the nine justices. (USCIS 2025 civics test, question 54 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q055",
+      "question": "How long do Supreme Court justices serve?",
+      "options": [
+        "Four (4) years",
+        "For life",
+        "Ten (10) years",
+        "Until the president leaves office"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: (For) life; Lifetime appointment; (Until) retirement. (USCIS 2025 civics test, question 55 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q056",
+      "question": "Supreme Court justices serve for life. Why?",
+      "options": [
+        "To represent their home states",
+        "To save the cost of elections",
+        "To be independent (of politics)",
+        "Because the Declaration of Independence requires it"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: To be independent (of politics); To limit outside (political) influence. (USCIS 2025 civics test, question 56 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q057",
+      "question": "Who is the Chief Justice of the United States now?",
+      "options": [
+        "John Roberts",
+        "Samuel Alito",
+        "Clarence Thomas",
+        "Sonia Sotomayor"
+      ],
+      "correct_answer": 0,
+      "explanation": "Correct as of November 2026. This answer changes with elections or appointments, so check uscis.gov/citizenship/testupdates before your interview. (USCIS 2025 civics test, question 57 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q058",
+      "question": "Name one power that is only for the federal government.",
+      "options": [
+        "Approve zoning and land use",
+        "Print paper money",
+        "Give a driver's license",
+        "Provide schooling and education"
+      ],
+      "correct_answer": 1,
+      "explanation": "USCIS accepts any of these answers: Print paper money; Mint coins; Declare war; Create an army; Make treaties; Set foreign policy. (USCIS 2025 civics test, question 58 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q059",
+      "question": "Name one power that is only for the states.",
+      "options": [
+        "Declare war",
+        "Mint coins",
+        "Give a driver's license",
+        "Make treaties"
+      ],
+      "correct_answer": 2,
+      "explanation": "USCIS accepts any of these answers: Provide schooling and education; Provide protection (police); Provide safety (fire departments); Give a driver’s license; Approve zoning and land use. (USCIS 2025 civics test, question 59 of 128.)",
+      "is_pyq": false
+    },
+    {
+      "id": "uscivics_q060",
+      "question": "What is the purpose of the 10th Amendment?",
+      "options": [
+        "It ended slavery.",
+        "It gives women the right to vote.",
+        "Powers not given to the federal government belong to the states or to the people.",
+        "It limits the president to two terms."
+      ],
+      "correct_answer": 2,
+      "explanation": "Official USCIS answer: (It states that the) powers not given to the federal government belong to the states or to the people. (USCIS 2025 civics test, question 60 of 128.)",
+      "is_pyq": false
+    }
+  ]
+}
