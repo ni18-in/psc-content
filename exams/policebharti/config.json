@@ -1,0 +1,17 @@
+{
+  "exam_id": "policebharti",
+  "content_version": "1.0.0",
+  "last_updated": "2026-11-29T00:00:00Z",
+  "chunks": [
+    "questions_marathi_vyakaran.json",
+    "questions_ankganit.json",
+    "questions_buddhimatta.json",
+    "questions_maharashtra_gk.json",
+    "questions_samanya_dnyan.json",
+    "questions_police_prashasan.json",
+    "questions_pyq_2024.json",
+    "questions_pyq_2023.json",
+    "questions_pyq_2021.json",
+    "questions_pyq_2018_2019.json"
+  ]
+}

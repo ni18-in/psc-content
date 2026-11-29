@@ -1,0 +1,94 @@
+{
+  "subjects": [
+    {
+      "id": "marathi_vyakaran",
+      "name_mr": "मराठी व्याकरण व शब्दसंग्रह",
+      "name_regional": "मराठी व्याकरण व शब्दसंग्रह",
+      "name_en": "Marathi Grammar & Vocabulary (Basic to Advanced)",
+      "icon": "auto_stories",
+      "question_count": 40,
+      "chunk_file": "questions_marathi_vyakaran.json"
+    },
+    {
+      "id": "ankganit",
+      "name_mr": "अंकगणित (Basic ते Advanced)",
+      "name_regional": "अंकगणित (Basic ते Advanced)",
+      "name_en": "Mathematics / Ankganit (Basic to Advanced)",
+      "icon": "calculate",
+      "question_count": 40,
+      "chunk_file": "questions_ankganit.json"
+    },
+    {
+      "id": "buddhimatta",
+      "name_mr": "बुद्धिमत्ता चाचणी (Basic ते Advanced)",
+      "name_regional": "बुद्धिमत्ता चाचणी (Basic ते Advanced)",
+      "name_en": "Reasoning / Buddhimatta (Basic to Advanced)",
+      "icon": "psychology",
+      "question_count": 40,
+      "chunk_file": "questions_buddhimatta.json"
+    },
+    {
+      "id": "maharashtra_gk",
+      "name_mr": "महाराष्ट्र विशेष सामान्य ज्ञान",
+      "name_regional": "महाराष्ट्र विशेष सामान्य ज्ञान",
+      "name_en": "Maharashtra Special GK (Geography, History, Reformers)",
+      "icon": "location_city",
+      "question_count": 40,
+      "chunk_file": "questions_maharashtra_gk.json"
+    },
+    {
+      "id": "samanya_dnyan",
+      "name_mr": "भारत GK, राज्यघटना, विज्ञान व संगणक",
+      "name_regional": "भारत GK, राज्यघटना, विज्ञान व संगणक",
+      "name_en": "Indian Polity, Science, History & Computer",
+      "icon": "public",
+      "question_count": 40,
+      "chunk_file": "questions_samanya_dnyan.json"
+    },
+    {
+      "id": "police_prashasan",
+      "name_mr": "पोलीस प्रशासन, कायदे (BNS) व वाहतूक",
+      "name_regional": "पोलीस प्रशासन, कायदे (BNS) व वाहतूक",
+      "name_en": "Police Admin, BNS/BNSS Laws & Traffic Rules",
+      "icon": "local_police",
+      "question_count": 35,
+      "chunk_file": "questions_police_prashasan.json"
+    },
+    {
+      "id": "pyq_2024",
+      "name_mr": "पोलीस भरती 2024 PYQ पेपर",
+      "name_regional": "पोलीस भरती 2024 PYQ पेपर",
+      "name_en": "Maharashtra Police Bharti 2024 PYQ Set",
+      "icon": "verified",
+      "question_count": 35,
+      "chunk_file": "questions_pyq_2024.json"
+    },
+    {
+      "id": "pyq_2023",
+      "name_mr": "पोलीस भरती 2023 PYQ पेपर",
+      "name_regional": "पोलीस भरती 2023 PYQ पेपर",
+      "name_en": "Maharashtra Police Bharti 2023 PYQ Set",
+      "icon": "verified",
+      "question_count": 35,
+      "chunk_file": "questions_pyq_2023.json"
+    },
+    {
+      "id": "pyq_2021",
+      "name_mr": "पोलीस भरती 2021 PYQ पेपर",
+      "name_regional": "पोलीस भरती 2021 PYQ पेपर",
+      "name_en": "Maharashtra Police Bharti 2021 PYQ Set",
+      "icon": "verified",
+      "question_count": 35,
+      "chunk_file": "questions_pyq_2021.json"
+    },
+    {
+      "id": "pyq_2018_2019",
+      "name_mr": "पोलीस भरती 2018–19 PYQ संच",
+      "name_regional": "पोलीस भरती 2018–19 PYQ संच",
+      "name_en": "Maharashtra Police Bharti 2018-2019 PYQ Set",
+      "icon": "verified",
+      "question_count": 30,
+      "chunk_file": "questions_pyq_2018_2019.json"
+    }
+  ]
+}
